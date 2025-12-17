@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# ML models & artifacts
+*.pkl
+*.joblib
+
+# Databases
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
